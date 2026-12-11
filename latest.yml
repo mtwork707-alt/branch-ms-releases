@@ -1,11 +1,11 @@
 version: 1.2.2
 files:
   - url: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.2/BMS-MT-Setup-1.2.2.exe
-    sha512: fUktSWdz+S9Qjf9dTdbcKHebfhVyFzKh0vUndvetN3+qgnjXo2R+bmLDzamYqeXagnyyXg249A58dnssVrClGA==
-    size: 72687959
+    sha512: W9AdJA3yjJdzYYmUnU5wi7ImvqM8AqLWNrl0cQsvP1efFArSbBgZs5GxtiW1k5zGEapD8LGqkQpKZILnTSRLow==
+    size: 72688029
 path: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.2/BMS-MT-Setup-1.2.2.exe
-sha512: fUktSWdz+S9Qjf9dTdbcKHebfhVyFzKh0vUndvetN3+qgnjXo2R+bmLDzamYqeXagnyyXg249A58dnssVrClGA==
-releaseDate: '2026-12-11T14:32:38.379Z'
+sha512: W9AdJA3yjJdzYYmUnU5wi7ImvqM8AqLWNrl0cQsvP1efFArSbBgZs5GxtiW1k5zGEapD8LGqkQpKZILnTSRLow==
+releaseDate: '2026-12-11T14:34:20.000Z'
 releaseNotes: |-
   - الأرقام في خلايا شاشة التقفيل بقت أكبر وأوضح
   - الخط العريض بقى بيطبق على الأرقام اللي جوه الخلايا
