@@ -1,0 +1,8 @@
+version: 1.2.0
+files:
+  - url: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.0/BMS-MT-Setup-1.2.0.exe
+    sha512: V2bmx66zwn14JAvzJ/dDF5T9/yaOhX/k8Bhq9OY5f7NJnpwBy7Bdkwl/lFpHpZdoT3d5jCYwXi2P66r2P7xGAw==
+    size: 72686963
+path: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.0/BMS-MT-Setup-1.2.0.exe
+sha512: V2bmx66zwn14JAvzJ/dDF5T9/yaOhX/k8Bhq9OY5f7NJnpwBy7Bdkwl/lFpHpZdoT3d5jCYwXi2P66r2P7xGAw==
+releaseDate: '2026-12-11T13:56:02.128Z'
