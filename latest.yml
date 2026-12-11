@@ -1,8 +1,15 @@
-version: 1.2.0
+version: 1.2.2
 files:
-  - url: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.0/BMS-MT-Setup-1.2.0.exe
-    sha512: V2bmx66zwn14JAvzJ/dDF5T9/yaOhX/k8Bhq9OY5f7NJnpwBy7Bdkwl/lFpHpZdoT3d5jCYwXi2P66r2P7xGAw==
-    size: 72686963
-path: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.0/BMS-MT-Setup-1.2.0.exe
-sha512: V2bmx66zwn14JAvzJ/dDF5T9/yaOhX/k8Bhq9OY5f7NJnpwBy7Bdkwl/lFpHpZdoT3d5jCYwXi2P66r2P7xGAw==
-releaseDate: '2026-12-11T13:56:02.128Z'
+  - url: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.2/BMS-MT-Setup-1.2.2.exe
+    sha512: fUktSWdz+S9Qjf9dTdbcKHebfhVyFzKh0vUndvetN3+qgnjXo2R+bmLDzamYqeXagnyyXg249A58dnssVrClGA==
+    size: 72687959
+path: https://gh-proxy.com/https://github.com/mtwork707-alt/branch-ms-releases/releases/download/v1.2.2/BMS-MT-Setup-1.2.2.exe
+sha512: fUktSWdz+S9Qjf9dTdbcKHebfhVyFzKh0vUndvetN3+qgnjXo2R+bmLDzamYqeXagnyyXg249A58dnssVrClGA==
+releaseDate: '2026-12-11T14:32:38.379Z'
+releaseNotes: |-
+  - الأرقام في خلايا شاشة التقفيل بقت أكبر وأوضح
+  - الخط العريض بقى بيطبق على الأرقام اللي جوه الخلايا
+  - الخانات بتتوسع مع الرقم بدل ما تتقطع
+  - السطور الرفيعة في مؤشر الأداء بقت غامقة وواضحة
+  - شاشة تحديث جديدة فيها قايمة التغييرات وحجم التنزيل وزرار لاحقاً
+  - شيلنا التوضيحات الزيادة من الشاشات
